@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="https://elara.travel"><img src="assets/chip-now.svg" alt="now: Elara" /></a>
-  <a href="https://ibalosh.com"><img src="assets/chip-site.svg" alt="site: ibalosh.com" /></a>
-  <a href="https://www.linkedin.com/in/ibalosh/"><img src="assets/chip-linkedin.svg" alt="LinkedIn: ibalosh" /></a>
+  <a href="https://elara.travel"><img src="https://img.shields.io/badge/now-Elara-0e7c86" alt="now: Elara" /></a>
+  <a href="https://ibalosh.com"><img src="https://img.shields.io/badge/site-ibalosh.com-0969da" alt="site: ibalosh.com" /></a>
+  <a href="https://www.linkedin.com/in/ibalosh/"><img src="https://img.shields.io/badge/LinkedIn-ibalosh-0a66c2?logo=linkedin" alt="LinkedIn: ibalosh" /></a>
 </p>
 
 <p align="center">
@@ -28,10 +28,8 @@
 - <img src="assets/icons/git-branch.svg" width="16" height="16" align="absmiddle" alt="" /> At [Wildbit](https://www.wildbit.com/), worked on [DeployBot](https://deploybot.com/) and [Beanstalk](https://beanstalkapp.com/), **code hosting and deployment tools**.
 - <img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" /> I care a lot about correctness, maintainability, and calm production systems.
 
-<p align="center"><b>Let's talk</b></p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ibalosh/"><img src="assets/linkedin-button.svg" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:ibalosh@gmail.com"><img src="assets/email-button.svg" alt="Email" /></a>
+  <b>Let's talk</b>&nbsp;
+  <a href="https://www.linkedin.com/in/ibalosh/"><img src="https://img.shields.io/badge/LinkedIn-ibalosh-0a66c2?logo=linkedin" alt="LinkedIn: ibalosh" /></a>
+  <a href="mailto:ibalosh@gmail.com"><img src="https://img.shields.io/badge/email-ibalosh%40gmail.com-0969da" alt="email: ibalosh@gmail.com" /></a>
 </p>
