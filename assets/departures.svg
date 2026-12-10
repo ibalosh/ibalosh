@@ -1,157 +1,149 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="124" viewBox="0 0 520 124">
   <style>
-    text { font-family: Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-weight: 700; text-anchor: middle; }
-    .flap { font-size: 52px; fill: #f5c518; }
+    text { font-family: Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-weight: 500; text-anchor: middle; }
+    .flap { font-size: 52px; }
+    .settled { fill: #111111; }
+    .flipping { fill: #2f5fd0; }
   </style>
-  <rect width="520" height="124" rx="14" fill="#0d0d0d"/>
-  <rect x="40" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="40" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="68.0" y="80.0" class="flap" opacity="0">H<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.0714;0.8157" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0714;0.0764" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">J<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0764;0.0814" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">Z<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0814;0.0864" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.0864;0.0914;0.7957;0.8007" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0914;0.0964" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">8<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0964;0.1014" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">I<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1014;0.7857" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">G<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.7857;0.7907" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">X<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.7907;0.7957" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">6<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8007;0.8057" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">N<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8057;0.8107" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="68.0" y="80.0" class="flap" opacity="0">C<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8107;0.8157" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="40" y="61.0" width="56" height="2" fill="#0b0b0b"/>
-  <rect x="104" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="104" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="132.0" y="80.0" class="flap" opacity="0">S<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.0800;0.8343" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">F<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.0800;0.0850;0.1050;0.1100" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">1<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.0850;0.0900;0.1150;0.1200" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0900;0.0950" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0950;0.1000" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">P<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1000;0.1050" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">9<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1100;0.1150" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">B<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1200;0.7943" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.7943;0.7993;0.8093;0.8143;0.8193;0.8243" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.7993;0.8043" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">O<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8043;0.8093;0.8243;0.8293" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">Z<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8143;0.8193" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="132.0" y="80.0" class="flap" opacity="0">C<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8293;0.8343" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="104" y="61.0" width="56" height="2" fill="#0b0b0b"/>
-  <rect x="168" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="168" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="196.0" y="80.0" class="flap" opacity="0">O<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.0886;0.8529" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">9<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.0886;0.0936;0.1286;0.1336;0.8229;0.8279" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">I<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0936;0.0986" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0986;0.1036" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1036;0.1086" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">J<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1086;0.1136" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">8<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1136;0.1186;0.8479;0.8529" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1186;0.1236" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">T<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1236;0.1286" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">L<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1336;0.1386" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">A<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1386;0.8029" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">G<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8029;0.8079;0.8179;0.8229" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">M<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8079;0.8129" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">X<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8129;0.8179" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8279;0.8329" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">D<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8329;0.8379" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">N<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8379;0.8429" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="196.0" y="80.0" class="flap" opacity="0">5<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8429;0.8479" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="168" y="61.0" width="56" height="2" fill="#0b0b0b"/>
-  <rect x="232" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="232" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="260.0" y="80.0" class="flap" opacity="0">L<animate attributeName="opacity" values="1;0;1;0;1;0;1" keyTimes="0.0000;0.0971;0.1321;0.1371;0.1571;0.8114;0.8714" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">1<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0971;0.1021" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1021;0.1071" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">3<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1071;0.1121;0.1121;0.1171" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">X<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1171;0.1221" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">T<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1221;0.1271;0.1471;0.1521" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">P<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1271;0.1321;0.1371;0.1421" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">F<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1421;0.1471" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">7<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1521;0.1571" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">5<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8114;0.8164;0.8664;0.8714" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">V<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8164;0.8214;0.8564;0.8614" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8214;0.8264" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8264;0.8314" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8314;0.8364" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8364;0.8414" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">6<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8414;0.8464" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8464;0.8514" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8514;0.8564" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="260.0" y="80.0" class="flap" opacity="0">J<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8614;0.8664" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="232" y="61.0" width="56" height="2" fill="#0b0b0b"/>
-  <rect x="296" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="296" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="324.0" y="80.0" class="flap" opacity="0">A<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.1057;0.8900" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1057;0.1107" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">C<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1107;0.1157" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">E<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1157;0.1207;0.1507;0.1557;0.1707;0.1757" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">9<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1207;0.1257" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1257;0.1307" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">V<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1307;0.1357" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">W<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1357;0.1407;0.8450;0.8500;0.8600;0.8650" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">5<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1407;0.1457;0.8750;0.8800" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">3<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1457;0.1507;0.8550;0.8600" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">F<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1557;0.1607" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">R<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1607;0.1657" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">4<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1657;0.1707" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">O<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1757;0.8200" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8200;0.8250;0.8800;0.8850" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">T<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8250;0.8300" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8300;0.8350" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8350;0.8400" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">Y<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8400;0.8450" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">B<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8500;0.8550" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8650;0.8700" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8700;0.8750" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="324.0" y="80.0" class="flap" opacity="0">N<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8850;0.8900" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="296" y="61.0" width="56" height="2" fill="#0b0b0b"/>
-  <rect x="360" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="360" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="388.0" y="80.0" class="flap" opacity="0">B<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.1143;0.9086" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">S<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1143;0.1193;0.1943;0.8286;0.8986;0.9036" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">I<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1193;0.1243;0.1743;0.1793" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">P<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1243;0.1293" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">Z<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1293;0.1343;0.1343;0.1393;0.1593;0.1643" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">5<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1393;0.1443;0.8836;0.8886" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">F<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1443;0.1493;0.8536;0.8586" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1493;0.1543" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1543;0.1593" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">9<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1643;0.1693;0.1843;0.1893" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">R<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1693;0.1743;0.1893;0.1943" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">1<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1793;0.1843" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8286;0.8336" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">W<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8336;0.8386" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">Y<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8386;0.8436" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">O<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.8436;0.8486;0.8686;0.8736;0.8736;0.8786" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">J<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8486;0.8536;0.8636;0.8686" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">L<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8586;0.8636;0.8886;0.8936" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">A<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8786;0.8836;0.9036;0.9086" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="388.0" y="80.0" class="flap" opacity="0">Q<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8936;0.8986" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="360" y="61.0" width="56" height="2" fill="#0b0b0b"/>
-  <rect x="424" y="24" width="56" height="76" rx="6" fill="#1f1f1f"/>
-  <rect x="424" y="24" width="56" height="38.0" rx="6" fill="#262626"/>
-  <text x="452.0" y="80.0" class="flap" opacity="0">I<animate attributeName="opacity" values="1;0;1;0;1" keyTimes="0.0000;0.1229;0.1479;0.1529;0.9271" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">J<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1229;0.1279;0.8871;0.8921" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1279;0.1329" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">8<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1329;0.1379;0.8921;0.8971" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">X<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1379;0.1429;0.9021;0.9071" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1429;0.1479" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">6<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1529;0.1579" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1579;0.1629;0.2079;0.2129;0.8721;0.8771" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">3<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1629;0.1679" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">9<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1679;0.1729" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">Z<animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0;1;0" keyTimes="0.0000;0.1729;0.1779;0.1779;0.1829;0.1829;0.1879;0.1879;0.1929;0.2029;0.2079" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">G<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1929;0.1979;0.8771;0.8821;0.8971;0.9021" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">4<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1979;0.2029" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">H<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.2129;0.8371;0.8621;0.8671" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">M<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8371;0.8421" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">E<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8421;0.8471;0.9121;0.9171" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">N<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8471;0.8521;0.9171;0.9221" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8521;0.8571" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8571;0.8621" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">V<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8671;0.8721" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">A<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8821;0.8871" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">B<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.9071;0.9121" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <text x="452.0" y="80.0" class="flap" opacity="0">Y<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.9221;0.9271" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
-  <rect x="424" y="61.0" width="56" height="2" fill="#0b0b0b"/>
+  <rect width="520" height="124" fill="#ffffff"/>
+  <rect x="40" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="68.0" y="80.0" class="flap settled" opacity="0">H<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.0714;0.8157" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0714;0.0764" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">J<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0764;0.0814" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">Z<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0814;0.0864" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.0864;0.0914;0.7957;0.8007" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0914;0.0964" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">8<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0964;0.1014" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap settled" opacity="0">I<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1014;0.7857" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">G<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.7857;0.7907" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">X<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.7907;0.7957" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">6<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8007;0.8057" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">N<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8057;0.8107" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="68.0" y="80.0" class="flap flipping" opacity="0">C<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8107;0.8157" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <rect x="104" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="132.0" y="80.0" class="flap settled" opacity="0">S<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.0800;0.8343" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">F<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.0800;0.0850;0.1050;0.1100" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">1<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.0850;0.0900;0.1150;0.1200" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0900;0.0950" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0950;0.1000" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">P<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1000;0.1050" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">9<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1100;0.1150" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap settled" opacity="0">B<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1200;0.7943" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.7943;0.7993;0.8093;0.8143;0.8193;0.8243" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.7993;0.8043" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">O<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8043;0.8093;0.8243;0.8293" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">Z<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8143;0.8193" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="132.0" y="80.0" class="flap flipping" opacity="0">C<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8293;0.8343" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <rect x="168" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="196.0" y="80.0" class="flap settled" opacity="0">O<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.0886;0.8529" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">9<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.0886;0.0936;0.1286;0.1336;0.8229;0.8279" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">I<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0936;0.0986" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0986;0.1036" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1036;0.1086" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">J<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1086;0.1136" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">8<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1136;0.1186;0.8479;0.8529" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1186;0.1236" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">T<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1236;0.1286" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">L<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1336;0.1386" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap settled" opacity="0">A<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1386;0.8029" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">G<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8029;0.8079;0.8179;0.8229" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">M<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8079;0.8129" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">X<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8129;0.8179" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8279;0.8329" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">D<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8329;0.8379" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">N<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8379;0.8429" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="196.0" y="80.0" class="flap flipping" opacity="0">5<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8429;0.8479" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <rect x="232" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="260.0" y="80.0" class="flap settled" opacity="0">L<animate attributeName="opacity" values="1;0;1;0;1" keyTimes="0.0000;0.0971;0.1571;0.8114;0.8714" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">1<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.0971;0.1021" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1021;0.1071" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">3<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1071;0.1121;0.1121;0.1171" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">X<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1171;0.1221" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">T<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1221;0.1271;0.1471;0.1521" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">P<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1271;0.1321;0.1371;0.1421" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">L<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1321;0.1371" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">F<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1421;0.1471" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">7<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1521;0.1571" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">5<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8114;0.8164;0.8664;0.8714" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">V<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8164;0.8214;0.8564;0.8614" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8214;0.8264" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8264;0.8314" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">E<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8314;0.8364" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8364;0.8414" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">6<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8414;0.8464" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8464;0.8514" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8514;0.8564" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="260.0" y="80.0" class="flap flipping" opacity="0">J<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8614;0.8664" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <rect x="296" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="324.0" y="80.0" class="flap settled" opacity="0">A<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.1057;0.8900" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1057;0.1107" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">C<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1107;0.1157" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">E<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1157;0.1207;0.1507;0.1557;0.1707;0.1757" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">9<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1207;0.1257" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1257;0.1307" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">V<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1307;0.1357" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">W<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1357;0.1407;0.8450;0.8500;0.8600;0.8650" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">5<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1407;0.1457;0.8750;0.8800" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">3<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1457;0.1507;0.8550;0.8600" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">F<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1557;0.1607" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">R<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1607;0.1657" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">4<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1657;0.1707" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap settled" opacity="0">O<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1757;0.8200" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8200;0.8250;0.8800;0.8850" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">T<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8250;0.8300" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8300;0.8350" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8350;0.8400" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">Y<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8400;0.8450" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">B<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8500;0.8550" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8650;0.8700" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8700;0.8750" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="324.0" y="80.0" class="flap flipping" opacity="0">N<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8850;0.8900" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <rect x="360" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="388.0" y="80.0" class="flap settled" opacity="0">B<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.1143;0.9086" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">S<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1143;0.1193;0.8986;0.9036" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">I<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1193;0.1243;0.1743;0.1793" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">P<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1243;0.1293" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">Z<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1293;0.1343;0.1343;0.1393;0.1593;0.1643" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">5<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1393;0.1443;0.8836;0.8886" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">F<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1443;0.1493;0.8536;0.8586" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1493;0.1543" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1543;0.1593" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">9<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1643;0.1693;0.1843;0.1893" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">R<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1693;0.1743;0.1893;0.1943" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">1<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1793;0.1843" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap settled" opacity="0">S<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1943;0.8286" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8286;0.8336" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">W<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8336;0.8386" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">Y<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8386;0.8436" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">O<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.8436;0.8486;0.8686;0.8736;0.8736;0.8786" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">J<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8486;0.8536;0.8636;0.8686" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">L<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8586;0.8636;0.8886;0.8936" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">A<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8786;0.8836;0.9036;0.9086" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="388.0" y="80.0" class="flap flipping" opacity="0">Q<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8936;0.8986" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <rect x="424" y="24" width="56" height="76" fill="#eef3fc"/>
+  <text x="452.0" y="80.0" class="flap settled" opacity="0">I<animate attributeName="opacity" values="1;0;1" keyTimes="0.0000;0.1229;0.9271" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">J<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1229;0.1279;0.8871;0.8921" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">0<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1279;0.1329" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">8<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1329;0.1379;0.8921;0.8971" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">X<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.1379;0.1429;0.9021;0.9071" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">U<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1429;0.1479" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">I<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1479;0.1529" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">6<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1529;0.1579" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">D<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1579;0.1629;0.2079;0.2129;0.8721;0.8771" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">3<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1629;0.1679" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">9<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1679;0.1729" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">Z<animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0;1;0" keyTimes="0.0000;0.1729;0.1779;0.1779;0.1829;0.1829;0.1879;0.1879;0.1929;0.2029;0.2079" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">G<animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0.0000;0.1929;0.1979;0.8771;0.8821;0.8971;0.9021" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">4<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.1979;0.2029" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap settled" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.2129;0.8371" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">M<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8371;0.8421" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">E<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8421;0.8471;0.9121;0.9171" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">N<animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0.0000;0.8471;0.8521;0.9171;0.9221" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8521;0.8571" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">K<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8571;0.8621" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">H<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8621;0.8671" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">V<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8671;0.8721" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">A<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.8821;0.8871" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">B<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.9071;0.9121" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="452.0" y="80.0" class="flap flipping" opacity="0">Y<animate attributeName="opacity" values="0;1;0" keyTimes="0.0000;0.9221;0.9271" dur="14.0s" calcMode="discrete" repeatCount="indefinite"/></text>
 </svg>

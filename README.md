@@ -17,15 +17,15 @@
 > fuelled by coffee and curiosity ☕
 ```
 
-# Hey there 👋
+# Hey there
 
-💻 I'm a Senior Software Engineer who likes working where software, infrastructure, and reliability meet.
+<img src="assets/icons/terminal.svg" width="16" height="16" alt="" /> I'm a Senior Software Engineer who likes working where software, infrastructure, and reliability meet.
 
-- ✈️ Now at [Elara](https://elara.travel), building an **AI travel concierge** (TypeScript, Mastra agents and workflows, Langfuse, Firebase, Cloud Run).
-- 🎓 At [elearnio](https://elearnio.com/), worked on the backend of an **online learning platform** for onboarding and training teams.
-- 👻 At [Ghost](https://ghost.org/), worked on the platform behind **independent publishing**.
-- ✉️ At [ActiveCampaign](https://www.activecampaign.com/), worked on [Postmark](https://postmarkapp.com/), **transactional email at high scale**.
-- 🛠️ At [Wildbit](https://www.wildbit.com/), worked on [DeployBot](https://deploybot.com/) and [Beanstalk](https://beanstalkapp.com/), **code hosting and deployment tools**.
-- 🧭 I care a lot about correctness, maintainability, and calm production systems.
+- <img src="assets/icons/plane.svg" width="16" height="16" alt="" /> Now at [Elara](https://elara.travel), building an **AI travel concierge** (TypeScript, Mastra agents and workflows, Langfuse, Firebase, Cloud Run).
+- <img src="assets/icons/graduation-cap.svg" width="16" height="16" alt="" /> At [elearnio](https://elearnio.com/), worked on the backend of an **online learning platform** for onboarding and training teams.
+- <img src="assets/icons/ghost.svg" width="16" height="16" alt="" /> At [Ghost](https://ghost.org/), worked on the platform behind **independent publishing**.
+- <img src="assets/icons/mail.svg" width="16" height="16" alt="" /> At [ActiveCampaign](https://www.activecampaign.com/), worked on [Postmark](https://postmarkapp.com/), **transactional email at high scale**.
+- <img src="assets/icons/git-branch.svg" width="16" height="16" alt="" /> At [Wildbit](https://www.wildbit.com/), worked on [DeployBot](https://deploybot.com/) and [Beanstalk](https://beanstalkapp.com/), **code hosting and deployment tools**.
+- <img src="assets/icons/shield-check.svg" width="16" height="16" alt="" /> I care a lot about correctness, maintainability, and calm production systems.
 
-📫 Reach out on [LinkedIn](https://www.linkedin.com/in/ibalosh/) or by [email](mailto:ibalosh@gmail.com).
+<img src="assets/icons/send.svg" width="16" height="16" alt="" /> Reach out on [LinkedIn](https://www.linkedin.com/in/ibalosh/) or by [email](mailto:ibalosh@gmail.com).
