@@ -29,7 +29,9 @@
 - <img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" /> I care a lot about correctness, maintainability, and calm production systems.
 
 <p align="center">
-  <b>Let's talk</b>&nbsp;
-  <a href="https://www.linkedin.com/in/ibalosh/"><img src="https://img.shields.io/badge/LinkedIn-ibalosh-0a66c2?logo=linkedin" alt="LinkedIn: ibalosh" /></a>
-  <a href="mailto:ibalosh@gmail.com"><img src="https://img.shields.io/badge/email-ibalosh%40gmail.com-0969da" alt="email: ibalosh@gmail.com" /></a>
+  <img src="assets/icons/message-circle.svg" width="16" height="16" align="absmiddle" alt="" /> <b>Let's talk</b>
+  &nbsp;&middot;&nbsp;
+  <img src="assets/icons/briefcase.svg" width="16" height="16" align="absmiddle" alt="" /> <a href="https://www.linkedin.com/in/ibalosh/">LinkedIn</a>
+  &nbsp;&middot;&nbsp;
+  <img src="assets/icons/mail.svg" width="16" height="16" align="absmiddle" alt="" /> <a href="mailto:ibalosh@gmail.com">ibalosh@gmail.com</a>
 </p>
