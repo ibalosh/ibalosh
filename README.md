@@ -28,7 +28,7 @@
 - <img src="assets/icons/git-branch.svg" width="16" height="16" align="absmiddle" alt="" /> At [Wildbit](https://www.wildbit.com/), worked on [DeployBot](https://deploybot.com/) and [Beanstalk](https://beanstalkapp.com/), **code hosting and deployment tools**.
 - <img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" /> I care a lot about correctness, maintainability, and calm production systems.
 
-<p align="center">
+<p>
   <img src="assets/icons/message-circle.svg" width="16" height="16" align="absmiddle" alt="" /> <b>Let's talk</b>
   &nbsp;&middot;&nbsp;
   <img src="assets/icons/briefcase.svg" width="16" height="16" align="absmiddle" alt="" /> <a href="https://www.linkedin.com/in/ibalosh/">LinkedIn</a>
