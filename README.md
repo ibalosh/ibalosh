@@ -4,19 +4,15 @@
   <a href="https://www.linkedin.com/in/ibalosh/"><img src="https://img.shields.io/badge/LinkedIn-ibalosh-0a66c2?logo=linkedin" alt="LinkedIn: ibalosh" /></a>
 </p>
 
+<p align="center">
+  <img src="assets/departures.svg" alt="Split-flap board flipping between HSOLABI and IBALOSH" />
+</p>
+
 ```
-
-                   ██╗ ██████╗   █████╗  ██╗       ██████╗  ███████╗ ██╗  ██╗
-                   ██║ ██╔══██╗ ██╔══██╗ ██║      ██╔═══██╗ ██╔════╝ ██║  ██║
-                   ██║ ██████╔╝ ███████║ ██║      ██║   ██║ ███████╗ ███████║
-                   ██║ ██╔══██╗ ██╔══██║ ██║      ██║   ██║ ╚════██║ ██╔══██║
-                   ██║ ██████╔╝ ██║  ██║ ███████╗ ╚██████╔╝ ███████║ ██║  ██║
-                   ╚═╝ ╚═════╝  ╚═╝  ╚═╝ ╚══════╝  ╚═════╝  ╚══════╝ ╚═╝  ╚═╝
-
 ~ $ whoami
 > senior software engineer
 ~ $ cat focus.txt
-> 🤖 AI agents · software · infrastructure · reliability
+> 🤖 AI agents · LLM systems · software · infrastructure · reliability
 ~ $ uptime
 > fuelled by coffee and curiosity ☕
 ```
