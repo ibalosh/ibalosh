@@ -28,7 +28,10 @@
 - <img src="assets/icons/git-branch.svg" width="16" height="16" align="absmiddle" alt="" /> At [Wildbit](https://www.wildbit.com/), worked on [DeployBot](https://deploybot.com/) and [Beanstalk](https://beanstalkapp.com/), **code hosting and deployment tools**.
 - <img src="assets/icons/shield-check.svg" width="16" height="16" align="absmiddle" alt="" /> I care a lot about correctness, maintainability, and calm production systems.
 
+<p align="center"><b>Let's talk</b></p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/ibalosh/"><img src="https://img.shields.io/badge/Reach_out_on-LinkedIn-2f5fd0?style=for-the-badge" alt="Reach out on LinkedIn" /></a>
-  <a href="mailto:ibalosh@gmail.com"><img src="https://img.shields.io/badge/or_by-email-2f5fd0?style=for-the-badge" alt="or by email" /></a>
+  <a href="https://www.linkedin.com/in/ibalosh/"><img src="assets/linkedin-button.svg" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:ibalosh@gmail.com"><img src="assets/email-button.svg" alt="Email" /></a>
 </p>
